@@ -10,19 +10,19 @@
       slug: 'daily-minimalist',
       name: 'Daily & Minimalist',
       desc: 'Warna nude susu lembut, glazed pearl, dan French tip klasik untuk tampilan anggun setiap hari.',
-      image: './images/image_2.png'
+      image: './image_2.png'
     },
     {
       slug: 'glam-occasion',
       name: 'Glam & Occasion',
       desc: 'Kilau cat-eye mewah, mutiara bridal, chrome Y2K, dan aksen floral 3D untuk momen istimewa.',
-      image: './images/image_3.png'
+      image: './image_3.png'
     },
     {
       slug: 'nail-care-tools',
       name: 'Nail Care & Tools',
       desc: 'Gel lem kuku, sticky tabs, vitamin kutikula, mini buffer kit, dan perlengkapan ukur kuku.',
-      image: './images/image_4.png'
+      image: './image_4.png'
     }
   ];
 
@@ -50,8 +50,8 @@
       hasSizes: true,
       price: 165000,
       stock: 8,
-      image: './images/image_3.png',
-      gallery: ['./images/image_3.png', './images/image_7.png', './images/image_9.png'],
+      image: './image_3.png',
+      gallery: ['./image_3.png', './image_7.png', './image_9.png'],
       shortDesc: 'Ukiran bunga 3D lembut dari gel pahat dipadukan mutiara kecil dan gradasi blush romantis.',
       desc: '3D Floral Coquette dipahat langsung dengan tangan sehingga tiap kelopak bunga tampak berdimensi dan mewah.\n\nDisegel rapi dengan gel pelindung agar tidak mudah tersangkut.'
     },
@@ -63,8 +63,8 @@
       hasSizes: true,
       price: 155000,
       stock: 12,
-      image: './images/image_7.png',
-      gallery: ['./images/image_7.png', './images/image_8.png', './images/image_9.png'],
+      image: './image_7.png',
+      gallery: ['./image_7.png', './image_8.png', './image_9.png'],
       shortDesc: 'Perpaduan gradasi coral rose keemasan dan aksen gold foil yang terinspirasi senja pantai Canggu.',
       desc: 'Bali Sunset Glam menghadirkan kehangatan senja Bali pada kuku Anda.\n\nSempurna untuk beach club, liburan resort, maupun perayaan ulang tahun.'
     },
@@ -76,8 +76,8 @@
       hasSizes: true,
       price: 185000,
       stock: 8,
-      image: './images/image_3.png',
-      gallery: ['./images/image_3.png', './images/image_5.png', './images/image_9.png'],
+      image: './image_3.png',
+      gallery: ['./image_3.png', './image_5.png', './image_9.png'],
       shortDesc: 'Set pengantin eksklusif dengan glaze mutiara, micro-pearl 3D, dan aksen rose gold untuk hari pernikahan.',
       desc: 'Bridal Pearl Luxury dirancang khusus untuk pengantin dan acara formal berkesan.\n\nSangat disarankan memilih Custom Size agar pas sempurna saat momen pemasangan cincin.'
     },
@@ -89,8 +89,8 @@
       hasSizes: true,
       price: 135000,
       stock: 11,
-      image: './images/image_8.png',
-      gallery: ['./images/image_8.png', './images/image_3.png', './images/image_9.png'],
+      image: './image_8.png',
+      gallery: ['./image_8.png', './image_3.png', './image_9.png'],
       shortDesc: 'Efek velvet cat-eye rose gold yang memantulkan cahaya mewah dari setiap sudut gerakan tangan.',
       desc: 'Cat Eye Rose Shimmer menggunakan gel magnetik premium dengan kilau 3D lembut yang tampak memukau saat makan malam, pesta, maupun sesi foto.\n\nDilengkapi kit pemasangan lengkap dan dapat digunakan kembali.'
     },
@@ -102,8 +102,8 @@
       hasSizes: true,
       price: 145000,
       stock: 10,
-      image: './images/image_8.png',
-      gallery: ['./images/image_8.png', './images/image_3.png', './images/image_9.png'],
+      image: './image_8.png',
+      gallery: ['./image_8.png', './image_3.png', './image_9.png'],
       shortDesc: 'Kilau metalik silver chrome dengan garis abstrak modern yang berani dan mencuri perhatian.',
       desc: 'Y2K Silver Chrome menggabungkan chrome powder berkualitas tinggi dan builder gel bening untuk efek cermin yang tajam.\n\nCocok untuk konser, pesta malam, dan editorial photoshoot.'
     },
@@ -115,8 +115,8 @@
       hasSizes: true,
       price: 85000,
       stock: 14,
-      image: './images/image_6.png',
-      gallery: ['./images/image_6.png', './images/image_2.png', './images/image_9.png'],
+      image: './image_6.png',
+      gallery: ['./image_6.png', './image_2.png', './image_9.png'],
       shortDesc: 'Desain micro-French putih bersih di atas dasar nude pink transparan. Elegan, natural, dan cocok untuk aktivitas harian maupun kerja.',
       desc: 'French Tip Classic dibuat dengan tangan menggunakan soft gel berkualitas salon untuk tampilan kuku rapi sepanjang hari.\n\nIsi dalam 1 set: 10 kuku press-on custom, mini nail file, wooden cuticle stick, alcohol prep pad, lem gel, dan sticky tabs.'
     },
@@ -128,8 +128,8 @@
       hasSizes: true,
       price: 79000,
       stock: 16,
-      image: './images/image_5.png',
-      gallery: ['./images/image_5.png', './images/image_1.png', './images/image_9.png'],
+      image: './image_5.png',
+      gallery: ['./image_5.png', './image_1.png', './image_9.png'],
       shortDesc: 'Warna putih susu sheer dengan kilau kaca lembut yang membuat jari tampak jenjang dan bersih.',
       desc: 'Milky Nude Gloss menghadirkan efek healthy nails ala studio manicure Bali tanpa perlu ke salon.\n\nRingan, lentur, dapat dipakai ulang hingga berkali-kali, dan dilengkapi kit pemasangan lengkap.'
     },
@@ -141,8 +141,8 @@
       hasSizes: true,
       price: 105000,
       stock: 10,
-      image: './images/image_2.png',
-      gallery: ['./images/image_2.png', './images/image_7.png', './images/image_9.png'],
+      image: './image_2.png',
+      gallery: ['./image_2.png', './image_7.png', './image_9.png'],
       shortDesc: 'Sentuhan pita pastel mungil yang dilukis tangan di atas warna blush lembut untuk gaya feminin manis.',
       desc: 'Pastel Ribbon Set memadukan nuansa balletcore yang lembut dengan detail pita halus.\n\nCocok dipakai untuk kencan, hangout santai, maupun hadiah manis untuk sahabat.'
     },
@@ -154,8 +154,8 @@
       hasSizes: true,
       price: 95000,
       stock: 12,
-      image: './images/image_7.png',
-      gallery: ['./images/image_7.png', './images/image_1.png', './images/image_9.png'],
+      image: './image_7.png',
+      gallery: ['./image_7.png', './image_1.png', './image_9.png'],
       shortDesc: 'Gradasi aura blush pink ke putih susu yang halus dan romantis, aman dipadukan dengan berbagai outfit.',
       desc: 'Soft Pink Ombre dibuat dengan teknik airbrush gel berlapis sehingga transisi warnanya terlihat mulus seperti kuku alami.\n\nTersedia pilihan ukuran XS–L serta Custom Size dengan foto koin.'
     },
@@ -167,8 +167,8 @@
       hasSizes: true,
       price: 110000,
       stock: 9,
-      image: './images/image_1.png',
-      gallery: ['./images/image_1.png', './images/image_2.png', './images/image_9.png'],
+      image: './image_1.png',
+      gallery: ['./image_1.png', './image_2.png', './image_9.png'],
       shortDesc: 'Aksen bunga daisy mini di atas base sheer ivory yang segar dan ceria untuk suasana tropis Bali.',
       desc: 'Sheer Daisy Minimalist dilukis satu per satu oleh artist kami di Bali dengan lapisan top coat anti-gores.\n\nNyaman dipakai mengetik dan beraktivitas sehari-hari.'
     },
@@ -180,8 +180,8 @@
       hasSizes: false,
       price: 55000,
       stock: 20,
-      image: './images/image_4.png',
-      gallery: ['./images/image_4.png'],
+      image: './image_4.png',
+      gallery: ['./image_4.png'],
       shortDesc: 'Lem cair press-on nails daya rekat kuat hingga 14 hari namun tetap aman dilepas dengan remover.',
       desc: 'Nail Glue Gel Strong Hold diformulasikan khusus agar press-on nails menempel kokoh tanpa gelembung udara.\n\nBotol kuas praktis memudahkan aplikasi tipis dan merata.'
     },
@@ -193,8 +193,8 @@
       hasSizes: false,
       price: 45000,
       stock: 20,
-      image: './images/image_4.png',
-      gallery: ['./images/image_4.png'],
+      image: './image_4.png',
+      gallery: ['./image_4.png'],
       shortDesc: 'Lem jelly bening fleksibel isi 24 lembar berbagai ukuran, praktis untuk pemakaian singkat & bisa dilepas pasang.',
       desc: 'Sticky Tabs Lem Stiker 24pcs sangat cocok untuk Anda yang ingin mengganti desain press-on nails dengan cepat tanpa merusak permukaan kuku palsu.\n\nTahan air untuk aktivitas harian 2–5 hari.'
     },
@@ -206,8 +206,8 @@
       hasSizes: false,
       price: 65000,
       stock: 15,
-      image: './images/image_4.png',
-      gallery: ['./images/image_4.png'],
+      image: './image_4.png',
+      gallery: ['./image_4.png'],
       shortDesc: 'Minyak perawatan kutikula botani dengan Vitamin E dan aroma mawar lembut untuk menjaga kuku tetap lembap.',
       desc: 'Vitamin Cuticle Oil menutrisi kulit di sekitar kuku agar tetap halus, sehat, dan bebas kering.\n\nIdeal digunakan setelah melepas press-on nails atau sebagai perawatan harian.'
     },
@@ -219,8 +219,8 @@
       hasSizes: false,
       price: 48000,
       stock: 18,
-      image: './images/image_4.png',
-      gallery: ['./images/image_4.png'],
+      image: './image_4.png',
+      gallery: ['./image_4.png'],
       shortDesc: 'Paket kikir dan buffer halus 2 sisi plus pendorong kutikula kayu untuk persiapan kuku sebelum memasang press-on.',
       desc: 'Mini Nail Buffer & File Kit membantu merapikan bentuk kuku asli serta menghaluskan permukaan kuku agar daya rekat lem jauh lebih maksimal.'
     },
@@ -232,8 +232,8 @@
       hasSizes: false,
       price: 75000,
       stock: 14,
-      image: './images/image_9.png',
-      gallery: ['./images/image_9.png', './images/image_4.png'],
+      image: './image_9.png',
+      gallery: ['./image_9.png', './image_4.png'],
       shortDesc: 'Set sampel 10 nomor tip kuku bening (0–9) dalam bentuk Almond & Coffin untuk menentukan ukuran permanen Anda.',
       desc: 'Custom Sizing Kit memudahkan Anda mencoba langsung seluruh nomor ukuran kuku di rumah.\n\nSimpan catatan nomor tiap jari Anda untuk pemesanan berikutnya di DY NAILS BALI.'
     }
